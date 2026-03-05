@@ -6,6 +6,12 @@ import Ejercicio3 from "./pages/Ejercicio3";
 import Ejercicio4 from "./pages/Ejercicio4";
 import Ejercicio5 from "./pages/Ejercicio5";
 import Luces from "./pages/Luces";
+import Lab1 from "./pages/lab/Lab1";
+import Lab2 from "./pages/lab/Lab2";
+import Lab3 from "./pages/lab/Lab3";
+import Lab4 from "./pages/lab/Lab4";
+import Lab5 from "./pages/lab/Lab5";
+import Lab6 from "./pages/lab/Lab6";
 
 const routes = [
   { path: "/", element: <Inicio />, index: true },
@@ -16,6 +22,12 @@ const routes = [
   { path: "ejercicio5", element: <Ejercicio5 /> },
   { path: "luces", element: <Luces />},
 
+  { path: "lab/ejercicio1", element: <Lab1 /> },
+  { path: "lab/ejercicio2", element: <Lab2 /> },
+  { path: "lab/ejercicio3", element: <Lab3 /> },
+  { path: "lab/ejercicio4", element: <Lab4 /> },
+  { path: "lab/ejercicio5", element: <Lab5 /> },
+  { path: "lab/ejercicio6", element: <Lab6 /> },
 ];
 
 export default routes;

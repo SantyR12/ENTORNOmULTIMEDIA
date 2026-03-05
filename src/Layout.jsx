@@ -30,16 +30,28 @@ function Layout() {
               </Dropdown>
             
               <Dropdown>
-                <Dropdown.Toggle as={Nav.Link} id="dropdown-custom">
+                <Dropdown.Toggle as={Nav.Link} id="dropdown-lab">
                   Laboratorio
                 </Dropdown.Toggle>
                 <Dropdown.Menu>
-                  <Dropdown.Item href="">Ejercicio 1</Dropdown.Item>
-                  <Dropdown.Item href="">Ejercicio 2</Dropdown.Item>
-                  <Dropdown.Item href="">Ejercicio 3</Dropdown.Item>
-                  <Dropdown.Item href="">Ejercicio 4</Dropdown.Item>
-                  <Dropdown.Item href="">Ejercicio 5</Dropdown.Item>
-                  <Dropdown.Item href="">Ejercicio 6</Dropdown.Item>
+                  <Dropdown.Item href="/lab/ejercicio1">
+                    Ejercicio 1 — Texturas + OrbitControls
+                  </Dropdown.Item>
+                  <Dropdown.Item href="/lab/ejercicio2">
+                    Ejercicio 2 — Modelo 3D + Iluminación
+                  </Dropdown.Item>
+                  <Dropdown.Item href="/lab/ejercicio3">
+                    Ejercicio 3 — Map / Alpha / Emissive + Notas
+                  </Dropdown.Item>
+                  <Dropdown.Item href="/lab/ejercicio4">
+                    Ejercicio 4 — Grupos y Animaciones
+                  </Dropdown.Item>
+                  <Dropdown.Item href="/lab/ejercicio5">
+                    Ejercicio 5 — HDRI Environment Map
+                  </Dropdown.Item>
+                  <Dropdown.Item href="/lab/ejercicio6">
+                    Ejercicio 6 — Living Room + Video + Audio
+                  </Dropdown.Item>
                 </Dropdown.Menu>
               </Dropdown>
             </Nav>
@@ -50,7 +62,7 @@ function Layout() {
       {/* Contenedor de las páginas con transiciones suaves */}
       <Container
         fluid
-        className="flex-grow-1 p-4"
+        className="flex-grow-1 p-0"
         style={{
           backgroundColor: "black",
           color: "white",
@@ -63,6 +75,7 @@ function Layout() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: 50 }}
             transition={{ duration: 0.8, ease: "easeInOut" }}
+            style={{ height: "100%" }}
           >
             <Outlet />
           </motion.div>
